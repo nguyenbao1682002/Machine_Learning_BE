@@ -1,0 +1,12 @@
+{
+  "cSpell.ignoreWords": ["esbuild", "middyfy", "unmarshall"],
+  "cSpell.words": ["Elskin", "envkey", "estec", "middlewares", "nosql", "websockets"],
+  "javascript.implicitProjectConfig.experimentalDecorators": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.formatDocument": "explicit",
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
